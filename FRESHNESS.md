@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Primorsky Krai: Official Internet Portal of Legal Information (region25) · `russia/primorsky/acts`
 
-- The official source last read and every act held here checked against it: **2026-11-28 05:57 UTC**.
+- The official source last read and every act held here checked against it: **2026-11-29 05:51 UTC**.
 - Acts held here: 2 569; current at the source: 2 569; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
