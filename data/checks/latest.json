@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:17:12Z",
+ "generated": "2026-12-03T06:16:49Z",
  "latest": {
   "pravo-primorsky|russia/primorsky/acts": {
    "attempt": 1,
@@ -12,26 +12,45 @@
     "sampled": 2
    },
    "census": {
-    "checked": 2569,
+    "checked": 2583,
     "current": 2569,
     "gone": 0,
     "held": 2569,
     "newest_in_repo": "2026-11-26",
-    "pending": 0,
+    "pending": 14,
     "repo": 2569,
-    "source_in_scope": 2569
+    "source_in_scope": 2583
    },
-   "check_id": "ru-pravo-primorsky-20261202T055112Z",
-   "commits": null,
+   "check_id": "ru-pravo-primorsky-20261203T054855Z",
+   "commits": {
+    "count": 2,
+    "from": "7999f476159f58654a541f4fdc8b6d1da1a2449a",
+    "to": "c61598e89ca1fa8b7876a1ac479f71c64efccbeb"
+   },
    "corpus": "russia/primorsky/acts",
    "error": null,
-   "finished": "2026-12-02T05:52:08Z",
+   "finished": "2026-12-03T05:50:11Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region25: 2569 law-type documents listed (every page read); 2569 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region25: 2583 law-type documents listed (every page read); 2569 held here; 14 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "2500202612020002",
+     "2500202612020003",
+     "2500202612020004",
+     "2500202612020005",
+     "2500202612020006",
+     "2500202612020007",
+     "2500202612020008",
+     "2500202612020009",
+     "2500202612020010",
+     "2500202612020011",
+     "2500202612020012",
+     "2500202612020013",
+     "2500202612020015",
+     "2500202612020016"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +58,41 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "2500202612020002",
+     "2500202612020003",
+     "2500202612020004",
+     "2500202612020005",
+     "2500202612020006",
+     "2500202612020007",
+     "2500202612020008",
+     "2500202612020009",
+     "2500202612020010",
+     "2500202612020011",
+     "2500202612020012",
+     "2500202612020013",
+     "2500202612020015",
+     "2500202612020016"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "2569 law-type documents in block region25; newest published 2026-11-26",
+   "snapshot": "2583 law-type documents in block region25; newest published 2026-12-02",
    "source": "pravo-primorsky",
-   "started": "2026-12-02T05:51:12Z",
+   "started": "2026-12-03T05:48:55Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261203-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +101,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 402,
+    "versions_checked": 403,
     "versions_differ": 0
    }
   }
