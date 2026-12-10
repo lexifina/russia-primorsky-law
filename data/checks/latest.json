@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:11:53Z",
+ "generated": "2026-12-10T01:07:42Z",
  "latest": {
   "pravo-primorsky|russia/primorsky/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 2583,
     "source_in_scope": 2583
    },
-   "check_id": "ru-pravo-primorsky-20261209T154631Z",
+   "check_id": "ru-pravo-primorsky-20261210T003810Z",
    "commits": null,
    "corpus": "russia/primorsky/acts",
    "error": null,
-   "finished": "2026-12-09T15:47:32Z",
+   "finished": "2026-12-10T00:39:07Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region25: 2583 law-type documents listed (every page read); 2583 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "2583 law-type documents in block region25; newest published 2026-12-02",
    "source": "pravo-primorsky",
-   "started": "2026-12-09T15:46:31Z",
+   "started": "2026-12-10T00:38:10Z",
    "unexplained": 0,
    "update": {
     "parts": []
